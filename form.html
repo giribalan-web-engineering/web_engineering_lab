@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - KEC Library</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: whitesmoke;
+            margin: 0;
+            padding: 0;
+        }
+
+        form {
+            background-color: white;
+            width: 50%;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 5px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            border: 1px solid gray;
+        }
+
+        input[type="submit"] {
+            background-color: navy;
+            color: white;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+input[type="reset"] {
+    background-color: navy;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+        input[type="submit"]:hover {
+            background-color: darkblue;
+        }
+input[type="reset"]:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <label for="regno">Register Number:</label>
+        <input type="text" id="regno" name="regno" placeholder="Enter Register Number" required>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter Full Name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter Email" required>
+
+        <label for="year">Year:</label>
+        <select id="year" name="year" required>
+            <option value="">Select Year</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="3rd">3rd Year</option>
+            <option value="4th">4th Year</option>
+        </select>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department" required>
+            	<option value="">Select Department</option>
+            	<option value="ECE">Electronics & Communication Engineering</option>
+            	<option value="CSE">Computer Science Engineering</option>
+		<option value="IT">Information Technology</option>
+            	<option value="MECH">Mechanical Engineering</option>
+            	<option value="CIVIL">Civil Engineering</option>
+            	<option value="EEE">Electrical and Electronics Engineering</option>
+		<option value="AIDS">Artificial Intelligence and Data Science</option>
+		<option value ="AIML">Artificial Intelligence and Machine Learning</option>
+		<option value="FT">Food Technology</option>
+		<option value="CHEM">Chemical Engineering</option>
+		<option value="AUTO">Automobile Engineering</option>
+		<option value="MTS">Mechatronics Engineering</option>		
+        </select>
+
+        <input type="submit" value="Register">
+	<input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
